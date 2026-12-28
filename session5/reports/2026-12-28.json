@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-28",
+  "orders_total": 6,
+  "items_total": 11,
+  "revenue_net": 39.2,
+  "revenue_gross": 46.65,
+  "by_hour": {
+    "9": {
+      "orders": 3,
+      "items": 6,
+      "revenue_net": 18.6
+    },
+    "10": {
+      "orders": 2,
+      "items": 3,
+      "revenue_net": 13.8
+    },
+    "16": {
+      "orders": 1,
+      "items": 2,
+      "revenue_net": 6.8
+    }
+  }
+}
